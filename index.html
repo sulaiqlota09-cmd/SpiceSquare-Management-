@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SpiceSquare Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('https://images.unsplash.com/photo-1552566626-52f8b828add9') no-repeat center center/cover;
+      color: white;
+    }
+
+    .overlay {
+      background: rgba(0,0,0,0.6);
+      min-height: 100vh;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 48px;
+      margin-bottom: 40px;
+      color: gold;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: gold;
+    }
+
+    .value {
+      font-size: 22px;
+      margin: 10px 0;
+    }
+
+  </style>
+</head>
+
+<body>
+<div class="overlay">
+
+<h1>SpiceSquare</h1>
+
+<div class="grid">
+
+  <div class="card">
+    <h2>📈 Sales</h2>
+    <div class="value">Daily Revenue: ₹4,250</div>
+    <div class="value">Weekly Revenue: ₹29,800</div>
+  </div>
+
+  <div class="card">
+    <h2>🧾 Expenses</h2>
+    <div class="value">Food Cost: ₹9,500</div>
+    <div class="value">Labor: ₹12,200</div>
+    <div class="value">Utilities: ₹2,800</div>
+  </div>
+
+  <div class="card">
+    <h2>📢 Marketing</h2>
+    <div class="value">Ad Spend: ₹3,500</div>
+    <div class="value">Impressions: 125,000</div>
+    <div class="value">Conversions: 4,800</div>
+  </div>
+
+  <div class="card">
+    <h2>📦 Stock</h2>
+    <div class="value">Wagyu Beef (3 units)</div>
+    <div class="value">Saffron (Low)</div>
+    <div class="value">Truffle Oil (2 bottles)</div>
+  </div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

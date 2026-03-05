@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Marketing</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:30px;
+}
+
+input{
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+}
+
+a{
+color:gold;
+text-decoration:none;
+display:block;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index.html">⬅ Back to Dashboard</a>
+
+<h1>Marketing Campaign</h1>
+
+<input id="adspend" placeholder="Ad Spend">
+
+<button onclick="saveMarketing()">Save</button>
+
+<p id="show"></p>
+
+<script>
+
+function saveMarketing(){
+
+let m=document.getElementById("adspend").value
+
+localStorage.setItem("marketing",m)
+
+document.getElementById("show").innerText="Ad Spend ₹ "+m
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

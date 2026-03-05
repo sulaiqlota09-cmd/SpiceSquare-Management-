@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sales - SpiceSquare</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+font-family:Arial;
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+input{
+padding:10px;
+margin:10px;
+width:200px;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+cursor:pointer;
+}
+
+a{
+color:gold;
+text-decoration:none;
+display:block;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index.html">⬅ Back to Dashboard</a>
+
+<h1>Sales Entry</h1>
+
+<input id="dinein" placeholder="Dine In Sale"><br>
+<input id="parcel" placeholder="Parcel Sale"><br>
+<input id="online" placeholder="Online Sale"><br>
+
+<button onclick="saveSale()">Save</button>
+
+<h2>Total Today</h2>
+
+<p id="total"></p>
+
+<script>
+
+function saveSale(){
+
+let d=parseInt(document.getElementById("dinein").value)||0
+let p=parseInt(document.getElementById("parcel").value)||0
+let o=parseInt(document.getElementById("online").value)||0
+
+let total=d+p+o
+
+localStorage.setItem("todaySales",total)
+
+document.getElementById("total").innerText="₹ "+total
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

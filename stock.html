@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stock</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:30px;
+}
+
+input{
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+}
+
+a{
+color:gold;
+text-decoration:none;
+display:block;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index.html">⬅ Back to Dashboard</a>
+
+<h1>Stock Entry</h1>
+
+<input id="item" placeholder="Item Name">
+<input id="qty" placeholder="Quantity">
+
+<button onclick="saveStock()">Save</button>
+
+<p id="stockList"></p>
+
+<script>
+
+function saveStock(){
+
+let item=document.getElementById("item").value
+let qty=document.getElementById("qty").value
+
+document.getElementById("stockList").innerText=item+" : "+qty
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

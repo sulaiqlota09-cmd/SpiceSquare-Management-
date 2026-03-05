@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expenses</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+body{
+background:#111;
+color:white;
+font-family:Arial;
+text-align:center;
+padding:30px;
+}
+
+input{
+padding:10px;
+margin:10px;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+}
+
+a{
+color:gold;
+text-decoration:none;
+display:block;
+margin-bottom:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<a href="index.html">⬅ Back to Dashboard</a>
+
+<h1>Add Expense</h1>
+
+<input id="expense" placeholder="Amount">
+
+<button onclick="saveExpense()">Save</button>
+
+<p id="showExpense"></p>
+
+<script>
+
+function saveExpense(){
+
+let e=document.getElementById("expense").value
+
+localStorage.setItem("expense",e)
+
+document.getElementById("showExpense").innerText="Expense ₹ "+e
+
+}
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
